@@ -8,7 +8,7 @@
   "server": {
     "ip": "einsteinpaglu.joinmc.world",
     "port": 24105,
-    "version": "26.4.1"
+    "version": "1.21.1"
   },
   "position": {
     "enabled": true,
